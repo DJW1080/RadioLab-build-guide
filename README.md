@@ -2,12 +2,12 @@
 
 **Build your own internet radio station, one chapter at a time.**
 
-## The book
+## Chapter 1: From Windows to Your First Ubuntu Server
 
-**[Chapter 1: From Windows to Your First Ubuntu Server](chapters/01-complete-ubuntu-server-build.md)**
+- **[Read Chapter 1 online](chapters/01-complete-ubuntu-server-build.md)**
+- **[Download Chapter 1 as Markdown](https://<scrubbed-url-domain>/DJW1080/RadioLab-build-guide/main/chapters/01-complete-ubuntu-server-build.md)** (save the linked page as a `.md` file)
+- [Screenshot selection and captions](chapters/01-screenshot-gallery.md)
 
-Our complete first chapter covers VirtualBox, installing Ubuntu Server 26.04.1 LTS, first login, package updates and firewall preparation. It follows **49 real numbered screenshots** from the author's build. The screenshot images are packaged separately for binary upload to `images/ch01/`; the illustrated Word edition embeds them.
+The fully illustrated Word edition has been assembled with all 49 original screenshots. Its binary DOCX and the selected PNG images have **not yet been uploaded to GitHub**; they must not be mistaken for available repository downloads.
 
-Earlier working notes: [VirtualBox installation](chapters/01-install-virtualbox-windows.md), [VM setup](chapters/01-virtualbox-setup.md), and [first Nginx exercise](chapters/01-lets-make-a-web-server.md).
-
-Next we will verify SSH, configure VM networking, and install Nginx. We will not modify the production L8Nite TX station.
+Chapter 1 covers VirtualBox, Ubuntu Server 26.04.1 LTS, first login, updates and firewall preparation. Next we will verify SSH, configure VM networking, and install Nginx. We will not modify the production L8Nite TX station.
